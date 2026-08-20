@@ -46,9 +46,8 @@
 
 ## 🌐 Socials:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/yusrabanu-shaikh-927470316/)
-
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail\&logoColor=white)](mailto:yusra937shaikh@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail\&logoColor=white)](mailto:mittalvaja2006@gmail.com
+)
 
 # 💻 Tech Stack:
 
@@ -70,15 +69,15 @@
 
 # 📊 GitHub Stats:
 
-![](https://github-readme-stats.vercel.app/api?username=yusra937shaikh\&theme=dark\&hide_border=false\&include_all_commits=true\&count_private=true)
+![](https://github-readme-stats.vercel.app/api?username=mitalvaja\&theme=dark\&hide_border=false\&include_all_commits=true\&count_private=true)
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=yusra937shaikh\&theme=dark\&hide_border=false)
+![](https://github-readme-streak-stats.herokuapp.com/?user=mitalvaja\&theme=dark\&hide_border=false)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=yusra937shaikh\&theme=dark\&hide_border=false\&include_all_commits=true\&count_private=true\&layout=compact)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=mitalvaja\&theme=dark\&hide_border=false\&include_all_commits=true\&count_private=true\&layout=compact)
 
 ## 🏆 GitHub Trophies
 
-![](https://github-profile-trophy.vercel.app/?username=yusra937shaikh\&theme=radical\&no-frame=false\&no-bg=false\&margin-w=4)
+![](https://github-profile-trophy.vercel.app/?username=mitalvaja\&theme=radical\&no-frame=false\&no-bg=false\&margin-w=4)
 
 ### ✍️ Random Dev Quote
 
@@ -86,16 +85,16 @@
 
 ### 🔝 Top Contributed Repo
 
-![](https://github-contributor-stats.vercel.app/api?username=yusra937shaikh\&limit=5\&theme=dark\&combine_all_yearly_contributions=true)
+![](https://github-contributor-stats.vercel.app/api?username=mitalvaja\&limit=5\&theme=dark\&combine_all_yearly_contributions=true)
 
 ---
 
 ## 🐍 My GitHub Contributions
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yusra937shaikh/yusra937shaikh/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
+  <img src="https://raw.githubusercontent.com/mitalvaja/mitalvaja/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
 </p>
 
 ---
 
-[![](https://komarev.com/ghpvc/?username=yusra937shaikh\&icon=0\&color=0)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=mitalvaja\&icon=0\&color=0)](https://visitcount.itsvg.in)
